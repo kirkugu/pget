@@ -84,7 +84,8 @@ $ git clone https://github.com/kirkugu/pget
 **curl or wget**: Extract the **zip'd tar file**
 ```
 $ wget https://github.com/kirkugu/pget/releases/download/v2.139/pget-v2.139.tz
-$ curl -O https://github.com/kirkugu/pget/releases/download/v2.139/pget-v2.139.tz
+or 
+$ curl -fLO https://github.com/kirkugu/pget/releases/download/v2.139/pget-v2.139.tz
 
 $ tar xvzf pget-v2.139.tz
 ```
