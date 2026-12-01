@@ -3,7 +3,7 @@
 ![Password Manager](https://img.shields.io/badge/Type-Password%20Manager-darkred) ![Passwords](https://img.shields.io/badge/Passwords-Encrypted-critical) ![Secrets](https://img.shields.io/badge/Secrets-Protected-success) ![Vault](https://img.shields.io/badge/Vault-GPG%20Encrypted-red)  ![Shell](https://img.shields.io/badge/Shell-POSIX%20sh-black) ![Linux](https://img.shields.io/badge/Platform-Linux-darkgreen) ![Encryption](https://img.shields.io/badge/Encryption-GPG%20AES256-red) ![Security](https://img.shields.io/badge/Security-Local%20Vault-critical) ![Terminal](https://img.shields.io/badge/UI-Terminal-lightgrey)
 ![No Cloud](https://img.shields.io/badge/Cloud-None-success) ![WSL](https://img.shields.io/badge/WSL-supported-blue?logo=linux&logoColor=white)
 
-**pget** is a feature rich interactive Linux CLI bash based Password Management tool using GPG-(AES256) backed encryption. Runs on on **Debian** (Kali, Ubuntu, Linux Mint, Zoran, etc); **Fedora** (Redhat, AlmaLinux Rocky Linux, etc); **WSL** (Windows Subsystem for Linux).
+**pget** is a feature rich interactive Linux CLI bash based Password Management tool using GPG-(AES256) backed encryption. Runs on on **Debian** (Kali, Ubuntu, Linux Mint, Zoran, etc); **Fedora** (Redhat, AlmaLinux Rocky Linux, etc); **Windows** (WSL - Windows Subsystem for Linux).
 
 ### Watch the short demo:
 <p align="left">
