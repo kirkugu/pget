@@ -79,18 +79,18 @@ There are 3 methods for downloading from your local linux based device:
 
 **git**:
 ```
-$ git clone https://github.com/wkrik/pget
+$ git clone https://github.com/kirkugu/pget
 ```
 **curl or wget**: Extract the **zip'd tar file**
 ```
-$ wget https://github.com/wkrik/pget/releases/download/v2.139/pget-v2.139.tz
-$ curl -O https://github.com/wkrik/pget/releases/download/v2.139/pget-v2.139.tz
+$ wget https://github.com/kirkugu/pget/releases/download/v2.139/pget-v2.139.tz
+$ curl -O https://github.com/kirkugu/pget/releases/download/v2.139/pget-v2.139.tz
 
 $ tar xvzf pget-v2.139.tz
 ```
 **Web browser**: Go to the URL
 ```
-https://github.com/wkrik/pget/releases/download/v2.139/pget-v2.139.tz
+https://github.com/kirkugu/pget/releases/download/v2.139/pget-v2.139.tz
 ```
 
 ---
