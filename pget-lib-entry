@@ -153,12 +153,9 @@ add_entry() {
   draw_header
   printf "\n\nAdd Entry\n--------------------\n\n"
 
-  while :; do
-    read_prompt title "Title: "
-    reject_tab_field "$title" || { restore_terminal_for_ui; draw_window; return; }
-    [ -n "$title" ] && break
-    printf "Title is required.\n\n"
-  done
+  read_prompt title "Title: "
+  reject_tab_field "$title" || { restore_terminal_for_ui; draw_window; return; }
+  [ -z "$title" ] && { restore_terminal_for_ui; draw_window; return; }
 
   printf "\n"
   read_prompt id "ID: "

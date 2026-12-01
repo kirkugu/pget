@@ -24,7 +24,7 @@
 # https://www.gnu.org/licenses/.
 #
 # ------------------------------------------------------------
-VERSION=v2.138
+VERSION=v2.139
 
 # ---- Paths and file setup ----
 #
