@@ -3,7 +3,11 @@
 1. Think vim!
 2. Searching Made Easy
 3. Formatting Entries
+4. Reduce Passphrase Prompts
+5. Security Tip: Clear Cached Master Passphrases
+
 ---
+
 ### 1. Think vim!
 Initially pget was vim based only. As the UI was developed
 vim like keystrokes were used to quickly launch what is
@@ -59,4 +63,31 @@ Here are some formatting tips to make searching easier:
 &nbsp;&nbsp;&nbsp;&nbsp;Shop: Costco <br>
 
 <img src="../gallery/09-PGET-Categories.jpg" width=70%>
+
+---
+
+### 4. Reduce Passphrase Prompts
+
+If you frequently launch pget or perform multiple searches throughout the day, you can increase the GPG agent cache duration to reduce how often you need to enter your master passphrase.
+
+For example, you can configure GPG to cache your master passphrase for 15 minutes of inactivity, with a maximum cache duration of 60 minutes.
+
+**See the document:** Customize.md, Section #9 - GPG Master Passphrase Caching.
+
+---
+
+### 5. Security Tip: Clear Cached Master Passphrases
+
+When you are finished using pget or stepping away from your computer, you can manually clear the cached master passphrases for all vaults by running:
+```
+$ pget -x
+```
+
+Alternatively, **press x** from within the pget interactive interface to clear the cache and exit. 
+
+Clearing the cache forces GPG to request the master passphrase the next time you access an encrypted vault.
+
+Keep your GPG agent cache duration as short as practical. Longer cache durations increase convenience but also increase the window of potential exposure.
+
+---
 

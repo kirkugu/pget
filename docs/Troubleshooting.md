@@ -5,6 +5,7 @@
 4. Dialog box borders render incorrectly when entering master password
 5. Fedora: dnf can't install "pwgen"
 6. Fedora: The encryption fails on the vim test.
+7. Repeatedly entering master passphrase too often
 
 ---
 
@@ -145,3 +146,39 @@ The pinentry program  is the secure password prompt program used by GPG and for 
 ```
 $ sudo dnf install pinentry pinentry-curses
 ```
+
+---
+# Troubleshooting
+1. VIM will not encrypt my password
+2. AES256.CFB is not known
+3. Can I force AES256 explicitly
+4. Dialog box borders render incorrectly when entering master password
+5. Fedora: dnf can't install "pwgen"
+6. Fedora: The encryption fails on the vim test.
+7. Repeatedly entering master passphrase too often
+
+---
+
+### 7. Repeatedly entering master passphrase too often
+Master passphrase caching is managed by GPG, not pget. The frequency of passphrase prompts can be controlled by adjusting the GPG agent cache expiration (TTL) settings.
+
+**See document: Customize.md, Section #9 - GPG Master Passphrase Caching.**
+
+Increasing the GPG agent cache duration can reduce the frequency of master passphrase prompts when:
+
+- Launching pget
+- Performing an interactive search
+- Opening an encrypted vault for editing
+
+The master passphrase will still be requested by GPG when:
+
+- Saving a new or modified entry
+- Deleting an entry
+- Saving an encrypted vault after editing
+- Switching between vaults
+
+**Security Consideration:** Increasing the cache duration improves convenience but also increases the length of time your master passphrase remains cached. Configure these settings according to your security requirements.
+
+---
+
+

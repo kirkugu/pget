@@ -10,6 +10,7 @@ these will need to be changed again.
 6. Auto kill cache on exit
 7. Display Settings
 8. Color Themes
+9. GPG Master Passphrase Caching
 
 ---
 
@@ -87,3 +88,47 @@ Controls the foreground and background colors used in pget.
   COPIED_BG=$(tput setab 2 2>/dev/null || printf '\033[42m')
   VAULT_FG=$(tput setaf 208 2>/dev/null || printf '\033[208m')
 ```
+
+---
+### 9. GPG Master Passphrase Caching
+By default, GPG can temporarily cache your master passphrase. You can customize how long the passphrase remains cached to avoid having to re-enter it every time you launch pget.
+
+Edit the following file:
+
+`~/.gnupg/gpg-agent.conf`
+
+Add or modify the following settings:
+
+```
+# GPG passphrase caching
+default-cache-ttl 900
+max-cache-ttl 3600
+```
+
+- **default-cache-ttl:** Number of seconds of inactivity before the cached passphrase expires (900 seconds = 15 minutes).
+- **max-cache-ttl:** Maximum number of seconds the passphrase remains cached, regardless of activity (3600 seconds = 60 minutes).
+
+Reload the GPG agent to apply the changes:
+
+```
+gpgconf --reload gpg-agent
+```
+
+Ensure the following variable is configured in pget:
+
+```
+AUTO_KILL_GPG_AGENT=0
+```
+
+To manually clear the cached passphrases for all vaults:
+
+```
+pget -x
+```
+
+**Security Warning:** While a master passphrase is cached, other processes running under your user account may be able to decrypt your vault without requiring the master passphrase. Longer cache times increase convenience but also increase the window of potential exposure.
+
+Choose cache times based on your individual security requirements.
+
+---
+
